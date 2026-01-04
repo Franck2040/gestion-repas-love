@@ -1,22 +1,92 @@
-# Welcome to your Lovable project
+# Portfolio Kenmeugne Calixte - Designer Graphique
 
-## Project info
+Un portfolio web moderne et interactif pour Kenmeugne Calixte, designer graphique spécialisé en visuels réseaux sociaux, flyers d'événements et présentations PowerPoint.
 
-**URL**: https://lovable.dev/projects/bdd8a4a0-3487-4847-a085-7be3f9259c67
+## 🎨 Aperçu
 
-## How can I edit this code?
+Ce portfolio présente de manière élégante et professionnelle les créations et services de Kenmeugne Calixte, avec une expérience utilisateur fluide et des animations soignées.
 
-There are several ways of editing your application.
+## ✨ Fonctionnalités
 
-**Use Lovable**
+### 🌟 Design & UX
+- **Interface moderne** : Design inspiré des meilleurs portfolios créatifs
+- **Thème sombre/clair** : Basculement fluide entre les thèmes
+- **Animations 60fps** : Transitions et animations optimisées
+- **Responsive design** : Parfaitement adapté à tous les écrans
+- **Grille animée** : Arrière-plan avec grille animée (sans points scintillants)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/bdd8a4a0-3487-4847-a085-7be3f9259c67) and start prompting.
+### 🧭 Navigation
+- **Sidebar rétractable** : Navigation élégante avec photo de profil
+- **Pages distinctes** : Architecture claire avec 4 pages principales
+- **Liens sociaux fixes** : Accès rapide aux profils professionnels
+- **Bouton de retour** : Navigation intuitive dans les projets
 
-Changes made via Lovable will be committed automatically to this repo.
+### 🌍 Multilingue
+- **Traduction automatique** : Détection de la langue du navigateur
+- **5 langues supportées** : Français, Anglais, Espagnol, Allemand, Italien
+- **Contenu adaptatif** : Tous les textes sont traduits automatiquement
 
-**Use your preferred IDE**
+### 📱 Pages
+1. **Accueil** : Présentation, services, outils, projets récents en bento grid
+2. **À propos** : Profil détaillé, processus de travail, compétences, statistiques
+3. **Projets** : 6 projets (2 Canva, 2 Photoshop, 2 PowerPoint) avec filtres
+4. **Contact** : Formulaire de contact, informations, services disponibles
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### 🎯 Projets
+- **Mind maps interactives** : Visualisation du processus créatif
+- **Détails complets** : Client, objectifs, outils, résultats, feedback
+- **Projets connexes** : Suggestions de projets similaires
+- **Évaluations clients** : Système d'étoiles et témoignages
+
+## 🛠️ Technologies
+
+- **Frontend** : React 18, TypeScript, Tailwind CSS
+- **Routing** : React Router DOM
+- **Animations** : CSS animations optimisées
+- **Icons** : Emojis et SVG personnalisés
+- **Build** : Vite
+- **Responsive** : Mobile-first design
+
+## 📦 Installation
+
+1. **Clonez le repository** :
+```bash
+git clone [URL_DU_REPO]
+cd gestion-repas-love
+```
+
+2. **Installez les dépendances** :
+```bash
+npm install
+```
+
+3. **Lancez le serveur de développement** :
+```bash
+npm run dev
+```
+
+4. **Ouvrez votre navigateur** :
+```
+http://localhost:3000
+```
+
+## 📞 Contact
+
+**Kenmeugne Calixte**
+- 📍 Nemours, 77140, France
+- 📞 +33 6 03 28 14 06
+- 📧 kenmeugnetchoupo@gmail.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/kenmeugne-calixte)
+- 🎨 [Behance](https://www.behance.net/franckkenmeugne)
+- 💻 [Upwork](https://www.upwork.com/freelancers/~019c4407e45d874893)
+
+## 📄 Licence
+
+Ce projet est développé pour Kenmeugne Calixte. Tous droits réservés.
+
+---
+
+**Design par Kenmeugne Calixte** ✨
 
 The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
 
